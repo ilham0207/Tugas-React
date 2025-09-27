@@ -1,0 +1,84 @@
+/* ------- Global Style ------- */
+:root {
+  font-family: system-ui, Avenir, Helvetica, Arial, sans-serif;
+  line-height: 1.5;
+  font-weight: 400;
+
+  /* Warna default terang */
+  color: #212529;                 /* teks hitam khas Bootstrap */
+  background-color: #ffffff;      /* latar putih */
+
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* ------- Link ------- */
+a {
+  font-weight: 500;
+  color: #0d6efd;                 /* biru Bootstrap */
+  text-decoration: none;
+}
+a:hover {
+  color: #0b5ed7;                  /* biru hover Bootstrap */
+}
+
+/* ------- Body ------- */
+body {
+  margin: 0;
+  padding: 0;
+  width: 100%;
+  min-width: 320px;
+  min-height: 100vh;
+  background-color: #ffffff;
+  color: #212529;
+  /* Hapus display:flex & place-items agar tidak memusatkan konten */
+}
+
+/* ------- Heading ------- */
+h1 {
+  font-size: 2.5rem;
+  line-height: 1.2;
+  font-weight: 700;
+  margin-top: 0;
+}
+
+/* ------- Button Reset ------- */
+button {
+  border-radius: 8px;
+  border: 1px solid transparent;
+  padding: 0.6em 1.2em;
+  font-size: 1rem;
+  font-weight: 500;
+  font-family: inherit;
+  background-color: #0d6efd;     /* warna tombol utama Bootstrap */
+  color: #fff;
+  cursor: pointer;
+  transition: background-color 0.25s, border-color 0.25s;
+}
+button:hover {
+  background-color: #0b5ed7;
+}
+button:focus,
+button:focus-visible {
+  outline: none;
+  box-shadow: 0 0 0 0.25rem rgba(13,110,253,0.25);
+}
+
+/* ------- Dark Mode (opsional) ------- */
+@media (prefers-color-scheme: dark) {
+  :root {
+    color: #f8f9fa;
+    background-color: #212529;
+  }
+  a {
+    color: #66b2ff;
+  }
+  a:hover {
+    color: #99ccff;
+  }
+  button {
+    background-color: #0d6efd;
+  }
+}
